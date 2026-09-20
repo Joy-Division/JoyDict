@@ -19,12 +19,12 @@ piece01.rcm
 piece02.rcm
 piece03.rcm
 piece04.rcm
-police_test00
 police_test00.cvd
+police_test00.cvg
 police_test00.mdc
 police_test00.tri
-police_test01
 police_test01.cvd
+police_test01.cvg
 police_test01.mdc
 police_test01.tri
 scenerio.gcx
