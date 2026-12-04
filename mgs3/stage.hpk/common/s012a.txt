@@ -14,6 +14,7 @@ but_def_blue.mdn
 but_def_blue.txn
 cachetrans.txn
 e00_shida01_cm.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

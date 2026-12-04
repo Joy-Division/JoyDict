@@ -11,8 +11,8 @@
 00141d5e.09|enedam.mtsq
 0014bdbf.08|sna_ladder.mtar
 0014bdbf.09|sna_ladder.mtsq
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 0018e539.0e|s006a0.mdn
 0018e74a.0e|s006a_window_frame.mdn
 001cad67.06|s006a_d.lt2
@@ -38,8 +38,8 @@
 00346de9.69|stname_s005a_j_alp_ovl.img
 00346e69.69|stname_s006a_j_alp_ovl.img
 00347c69.69|stname_s012a_j_alp_ovl.img
-0035945b.08|
-0035945b.09|
+0035945b.08|dragnov_low.mtar
+0035945b.09|dragnov_low.mtsq
 00371503.0e|label_amo_akm.mdn
 00375bb7.0e|label_amo_saa.mdn
 0037a7bf.0e|ibox_weapon_riflel_body.mdn
@@ -70,8 +70,8 @@
 0055a9c3.0e|frg_deadleaf1_cm.mdn
 005c6f46.0e|sna_hair_weight_dmo.mdn
 005c6f46.11|sna_hair_weight_dmo.eft
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 00625647.0e|e00_shitakusa01_cm.mdn
 0062f6cb.0e|ibox_uniform_body.mdn
 0063c1b6.0e|label_weapon_akm.mdn
@@ -104,7 +104,7 @@
 008bd716.0e|amana_petal01_cm.mdn
 009461f3.0e|akkf_low.mdn
 009461f3.11|akkf_low.eft
-009792ab.14|
+009792ab.14|flare.txn
 0098c9cf.69|stname_s005a_alp_ovl.img
 009a5c9c.08|s006a_snake.mtar
 009a5c9c.09|s006a_snake.mtsq
@@ -144,8 +144,8 @@
 00d09d30.0e|ibox_battery_body.mdn
 00d48b93.0e|scop_ene_low.mdn
 00d48b93.11|scop_ene_low.eft
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00d913c7.0e|ibox_weapon_sp_body.mdn
 00d9ea93.0e|label_sp_m16.mdn
 00dadae4.0e|ibox_medicine_a_body.mdn

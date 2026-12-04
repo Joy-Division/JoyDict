@@ -6,6 +6,7 @@ dbgbox_cago_shd.mdl
 dbgbox_cago_shd.tri
 dbgbox_raiton_shd.mdl
 dbgbox_raiton_shd.tri
+flare.tri
 frg_deadleaf1_cm.rcm
 frg_leaf2_cm.rcm
 frg_soil1_cm.rcm

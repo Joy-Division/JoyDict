@@ -10,6 +10,7 @@ eve_item_hair.tri
 eve_item_holster.eft
 eve_item_holster.mdl
 eve_item_holster.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -71,6 +72,8 @@ s211b_repeat_enkei.mdl
 s211b_repeat_enkei.tri
 s211b_water2.mdl
 s211b_water2.tri
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_low.eft
 saaa_low.mdl
 scenerio.gcx

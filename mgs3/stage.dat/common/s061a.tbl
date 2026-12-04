@@ -153,7 +153,7 @@
 009461f3.0d|akkf_low.mdl
 009461f3.11|akkf_low.eft
 009707ad.0d|trap_pitfall_leaf50.mdl
-009792ab.03|
+009792ab.03|flare.tri
 0098c9df.69|stname_s045a_alp_ovl.img
 009d1246.6c|frg_wood1_cm.rcm
 009d9246.6c|frg_wood2_cm.rcm
@@ -193,8 +193,8 @@
 00d81b15.0d|trap_pitfall_pick00.mdl
 00d81b16.0d|trap_pitfall_pick01.mdl
 00d81b17.0d|trap_pitfall_pick02.mdl
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00d913c7.03|ibox_weapon_sp_body.tri
 00d913c7.0d|ibox_weapon_sp_body.mdl
 00d9ea93.03|label_sp_m16.tri

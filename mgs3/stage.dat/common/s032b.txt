@@ -9,6 +9,7 @@ cache.var
 cachetrans.tri
 duel_pause.la2
 duel_pause_0.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

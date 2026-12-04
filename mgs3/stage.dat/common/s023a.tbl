@@ -5,8 +5,8 @@
 000c5b40.6c|ring_m63_cm.rcm
 000fce05.0d|oce_def_facehi.mdl
 000fce05.10|oce_def_facehi.cvd
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 00180720.02|scenerio.gcx
 001cf23b.6c|frg_soil1_cm.rcm
 001d723b.6c|frg_soil2_cm.rcm
@@ -15,8 +15,8 @@
 002339f1.09|locker.mtsq
 00244317.06|s023a_sky_grade.lt2
 00244317.0d|s023a_sky_grade.mdl
-00276f74.08|
-00276f74.09|
+00276f74.08|saa_oce23a.mtar
+00276f74.09|saa_oce23a.mtsq
 0028510a.0d|amd_amo_low.mdl
 0028510a.11|amd_amo_low.eft
 002aa697.5f|duel_pause.la2
@@ -60,8 +60,8 @@
 006138ed.09|lps_def.mtsq
 006138ed.0d|lps_def.mdl
 006138ed.10|lps_def.cvd
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 0062196b.68|cache.var
 00625647.6c|e00_shitakusa01_cm.rcm
 00730311.03|
@@ -83,7 +83,7 @@
 00872d43.0d|label_grd_gad.mdl
 00888504.0d|oce_item_bere_def.mdl
 008bd716.6c|amana_petal01_cm.rcm
-009792ab.03|
+009792ab.03|flare.tri
 009a68ba.03|duel_pause_0.tri
 009c449c.08|s023a_snake.mtar
 009c449c.09|s023a_snake.mtsq
@@ -115,8 +115,8 @@
 00c9d117.0d|label_amo_1911.mdl
 00cd6ac5.0d|s023a_thin_tree1.mdl
 00ce43e2.03|phase_spa_0.tri
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00dadae6.0d|ibox_medicine_b_body.mdl
 00de2e1c.0d|null_skeleton.mdl
 00e1390e.0d|mak_def.mdl

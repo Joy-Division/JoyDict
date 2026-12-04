@@ -8,6 +8,7 @@ cache.var
 cachetrans.tri
 e00_shida01_cm.rcm
 feather_pca_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -67,6 +68,10 @@ phase_spa.la2
 phase_spa_0.tri
 rgd5_splinter_cm.rcm
 ring_m63_cm.rcm
+rope_pendulum.mtar
+rope_pendulum.mtsq
+rope_suspend.mtar
+rope_suspend.mtsq
 s005a_tsuribashi_rope_1m_sh.mdl
 s044a_light_1.mdl
 s051a.bin

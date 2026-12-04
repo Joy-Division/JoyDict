@@ -23,6 +23,8 @@ cachetrans.tri
 door.mtar
 door.mtsq
 doracaena1_cm.rcm
+dragnov_low.mtar
+dragnov_low.mtsq
 ene_item_amdmagpouch_spe.eft
 ene_item_amdmagpouch_spe.mdl
 ene_item_knife_spe.eft
@@ -38,6 +40,7 @@ enedrag.mtsq
 enemy.mtar
 enemy.mtsq
 fether_par_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -70,6 +73,8 @@ itha_amo_low.eft
 itha_amo_low.mdl
 itha_low.eft
 itha_low.mdl
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdl
 label_amo_m16.mdl
 label_amo_m37.mdl
@@ -86,6 +91,10 @@ label_sp_mk22.mdl
 label_weapon_svd.mdl
 locker.mtar
 locker.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_detach_low.mdl
 m63a_amo_low.eft
 m63a_amo_low.mdl

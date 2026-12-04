@@ -10,8 +10,8 @@
 00141d5e.09|enedam.mtsq
 00172a85.0d|scr_suiteki1.mdl
 00172a85.10|scr_suiteki1.cvd
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 00180720.02|scenerio.gcx
 001bdd39.0d|s064a0.mdl
 001cf23b.6c|frg_soil1_cm.rcm
@@ -37,8 +37,8 @@
 0034cce9.69|stname_s063a_j_alp_ovl.img
 0034cd69.69|stname_s064a_j_alp_ovl.img
 0034cde9.69|stname_s065a_j_alp_ovl.img
-0035945b.08|
-0035945b.09|
+0035945b.08|dragnov_low.mtar
+0035945b.09|dragnov_low.mtsq
 0036f7e6.0d|s064a_river_splash.mdl
 0036f7e6.10|s064a_river_splash.cvd
 00371503.0d|label_amo_akm.mdl
@@ -79,8 +79,8 @@
 0058c9e7.69|stname_s063a_alp_ovl.img
 005c6f46.0d|sna_hair_weight_dmo.mdl
 005c6f46.11|sna_hair_weight_dmo.eft
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 0062196b.68|cache.var
 00625647.6c|e00_shitakusa01_cm.rcm
 006bd280.0d|s063a_small_tree3.mdl
@@ -115,7 +115,7 @@
 008bd716.6c|amana_petal01_cm.rcm
 009461f3.0d|akkf_low.mdl
 009461f3.11|akkf_low.eft
-009792ab.03|
+009792ab.03|flare.tri
 0098c9e7.69|stname_s065a_alp_ovl.img
 009d1246.6c|frg_wood1_cm.rcm
 009d9246.6c|frg_wood2_cm.rcm

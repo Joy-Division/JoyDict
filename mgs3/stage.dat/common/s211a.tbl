@@ -10,8 +10,8 @@
 001cf23b.6c|frg_soil1_cm.rcm
 001d723b.6c|frg_soil2_cm.rcm
 001df23b.6c|frg_soil3_cm.rcm
-00276f74.08|
-00276f74.09|
+00276f74.08|saa_oce23a.mtar
+00276f74.09|saa_oce23a.mtsq
 002aac22.03|grid_shd_weapon_a.tri
 002aac22.0d|grid_shd_weapon_a.mdl
 002bfd02.03|
@@ -52,7 +52,7 @@
 00857240.6c|rgd5_splinter_cm.rcm
 00888504.03|oce_item_bere_def.tri
 00888504.0d|oce_item_bere_def.mdl
-009792ab.03|
+009792ab.03|flare.tri
 009d1246.6c|frg_wood1_cm.rcm
 009d9246.6c|frg_wood2_cm.rcm
 009e1246.6c|frg_wood3_cm.rcm

@@ -68,6 +68,8 @@ srr_nb_8.mdn
 srr_nb_9.mdn
 srr_nb_colon.mdn
 srr_nb_none.mdn
+thu_item_glove_drop_left.van
+thu_item_glove_drop_right.van
 timer.la2
 timer_0.txn
 timer_pal.la2

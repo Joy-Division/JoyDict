@@ -36,8 +36,8 @@
 0055a9c3.6c|frg_deadleaf1_cm.rcm
 0059fc92.03|
 0062196b.68|cache.var
-0062412d.0d|
-0062412d.11|
+0062412d.0d|scam_a.mdl
+0062412d.11|scam_a.eft
 00625647.6c|e00_shitakusa01_cm.rcm
 00689d29.5f|
 006ff42c.0d|
@@ -50,7 +50,7 @@
 008bd716.6c|amana_petal01_cm.rcm
 00942913.08|
 00942913.09|
-009792ab.03|
+009792ab.03|flare.tri
 009d1246.6c|frg_wood1_cm.rcm
 009d9246.6c|frg_wood2_cm.rcm
 009e1246.6c|frg_wood3_cm.rcm
@@ -81,7 +81,7 @@
 00e97441.6c|frg_chaff_02_cm.rcm
 00e9e869.03|
 00e9f441.6c|frg_chaff_03_cm.rcm
-00ef0f5a.03|
+00ef0f5a.03|online_map_0.tri
 00f47fd1.5f|phase_fre.la2
 00f4823e.5f|phase_ger.la2
 00f48c0d.5f|phase_ita.la2

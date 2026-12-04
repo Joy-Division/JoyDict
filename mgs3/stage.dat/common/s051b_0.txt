@@ -27,6 +27,7 @@ fea_item_hair.eft
 fea_item_hair.mdl
 fea_item_tongue_dmo.mdl
 fea_item_tongue_dmo.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

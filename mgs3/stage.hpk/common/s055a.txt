@@ -102,6 +102,8 @@ itha_amo_low.mdn
 itha_low.eft
 itha_low.mdn
 itha_low.txn
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdn
 label_amo_1911.txn
 label_amo_cig.mdn

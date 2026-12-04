@@ -24,6 +24,7 @@ ene_item_knife_kgb.mdn
 ene_kgb.mdn
 ene_kgb_jyuwaki.eft
 ene_kgb_jyuwaki.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

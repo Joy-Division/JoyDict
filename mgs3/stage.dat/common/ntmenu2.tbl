@@ -33,8 +33,8 @@
 002bfd02.03|
 003043e2.03|phase_ita_0.tri
 003262e8.6e|auth.raw
-003511cf.03|
-003511cf.0d|
+003511cf.03|gako.tri
+003511cf.0d|gako.mdl
 003592cc.5f|phase.la2
 0037a7bf.03|ibox_weapon_riflel_body.tri
 0037a7bf.0d|ibox_weapon_riflel_body.mdl
@@ -64,9 +64,9 @@
 005e86e4.5f|
 00601ba7.03|
 0062196b.68|cache.var
-0062412d.03|
-0062412d.0d|
-0062412d.11|
+0062412d.03|scam_a.tri
+0062412d.0d|scam_a.mdl
+0062412d.11|scam_a.eft
 006393d7.03|
 0063c1b6.03|label_weapon_akm.tri
 0063c1b6.0d|label_weapon_akm.mdl
@@ -149,7 +149,7 @@
 00ebc35d.0d|ibox_weapon_grd_body.mdl
 00ec1ae3.03|ibox_weapon_rpg_body.tri
 00ec1ae3.0d|ibox_weapon_rpg_body.mdl
-00ef0f5a.03|
+00ef0f5a.03|online_map_0.tri
 00f1d8e1.5f|
 00f2f463.5f|
 00f47fd1.5f|phase_fre.la2

@@ -33,8 +33,8 @@
 0059fc92.03|
 005cf640.10|s062a_window_brk.cvd
 0062196b.68|cache.var
-0062412d.0d|
-0062412d.11|
+0062412d.0d|scam_a.mdl
+0062412d.11|scam_a.eft
 00625647.6c|e00_shitakusa01_cm.rcm
 00689d29.5f|
 006a390b.0d|
@@ -84,7 +84,7 @@
 00e9f441.6c|frg_chaff_03_cm.rcm
 00ead387.6c|wframe_brk_prt_0.rcm
 00ead388.6c|wframe_brk_prt_1.rcm
-00ef0f5a.03|
+00ef0f5a.03|online_map_0.tri
 00f47fd1.5f|phase_fre.la2
 00f4823e.5f|phase_ger.la2
 00f48c0d.5f|phase_ita.la2

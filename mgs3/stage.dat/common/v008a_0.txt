@@ -35,6 +35,7 @@ eve_item_hair_tac.mdl
 eve_item_hair_tac.tri
 eve_tac_dmo.mdl
 eve_tac_dmo.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

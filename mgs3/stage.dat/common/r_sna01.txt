@@ -133,6 +133,8 @@ icon_wep_tnt_alp_ovl.img
 icon_wep_toach_alp_ovl.img
 icon_wep_wpgrd_alp_ovl.img
 intrude.la2
+itembox_sample.mdl
+itembox_sample.tri
 itembox_sample_shd.mdl
 itha_amo.eft
 itha_amo.mdl

@@ -58,6 +58,7 @@ ene_kgb_dam.mdl
 ene_kgb_jyuwaki.eft
 ene_kgb_jyuwaki.mdl
 ene_spe.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

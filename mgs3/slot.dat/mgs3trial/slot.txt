@@ -105,6 +105,7 @@ mk22.tri
 mlk_def.mdl
 mlk_def.tri
 moshinnagan_0.tri
+moshinnagan_slot.la2
 mosinnagant.mtar
 mosinnagant.mtsq
 msa_def.mdl

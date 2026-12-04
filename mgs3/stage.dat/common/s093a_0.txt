@@ -38,6 +38,7 @@ ene_item_water_def.mdl
 ene_jyuwaki.eft
 ene_jyuwaki.mdl
 ene_jyuwaki.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

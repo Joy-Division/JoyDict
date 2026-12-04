@@ -16,6 +16,7 @@ ene_item_knife_spe.eft
 ene_item_knife_spe.mdn
 ene_spe.cvd
 ene_spe.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn
@@ -46,6 +47,8 @@ itha_amo_low.eft
 itha_amo_low.mdn
 itha_low.eft
 itha_low.mdn
+ithaca_low.mtar
+ithaca_low.mtsq
 kng_def.cvd
 kng_def.mdn
 ko_bee_cls_cm.mdn
@@ -62,6 +65,10 @@ lps_def.cvd
 lps_def.mdn
 lps_def.mtar
 lps_def.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_low.eft
 m63a_amo_low.mdn
 m63a_low.eft
@@ -91,6 +98,8 @@ s023a_sky_grade.lt2
 s023a_sky_grade.mdn
 s023a_snake.mtar
 s023a_snake.mtsq
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_low.eft
 saaa_low.mdn
 sky_d_1.lt2

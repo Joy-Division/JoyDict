@@ -11,8 +11,8 @@
 001cf23b.0e|frg_soil1_cm.mdn
 001d723b.0e|frg_soil2_cm.mdn
 001df23b.0e|frg_soil3_cm.mdn
-00276f74.08|
-00276f74.09|
+00276f74.08|saa_oce23a.mtar
+00276f74.09|saa_oce23a.mtsq
 002aac22.0e|grid_shd_weapon_a.mdn
 002aac22.14|grid_shd_weapon_a.txn
 002bfd02.14|
@@ -46,7 +46,7 @@
 00857240.0e|rgd5_splinter_cm.mdn
 00888504.0e|oce_item_bere_def.mdn
 00888504.14|oce_item_bere_def.txn
-009792ab.14|
+009792ab.14|flare.txn
 009d1246.0e|frg_wood1_cm.mdn
 009d9246.0e|frg_wood2_cm.mdn
 009e1246.0e|frg_wood3_cm.mdn

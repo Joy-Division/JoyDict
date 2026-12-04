@@ -70,6 +70,8 @@ itha_amo_low.eft
 itha_amo_low.mdl
 itha_low.eft
 itha_low.mdl
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdl
 label_amo_mk22.mdl
 label_amo_saa.mdl

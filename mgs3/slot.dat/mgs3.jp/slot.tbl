@@ -207,7 +207,7 @@
 090:001d00a9.03|svv_back_0.tri
 090:00235ed5.03|
 090:002360b8.03|
-090:00238057.03|
+090:00238057.03|sv_cure.tri
 090:0026473d.5f|svv_back.la2
 090:00432655.6c|bull_pipo_gun_xr_cm.rcm
 090:004733d7.69|cr_icon_splint_alp_ovl.img
@@ -430,7 +430,7 @@
 157:008c6997.09|sna_wp_mosin.mtsq
 157:009b7858.08|mosinnagant.mtar
 157:009b7858.09|mosinnagant.mtsq
-157:00fc4940.5f|
+157:00fc4940.5f|moshinnagan_slot.la2
 158:00413aa8.03|sna_def.tri
 158:00413aa8.0d|sna_def.mdl
 158:00413aa8.10|sna_def.cvd

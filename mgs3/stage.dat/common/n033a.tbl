@@ -37,8 +37,8 @@
 005b8726.0d|n033a_lightA.mdl
 005b8727.0d|n033a_lightB.mdl
 0062196b.68|cache.var
-0062412d.0d|
-0062412d.11|
+0062412d.0d|scam_a.mdl
+0062412d.11|scam_a.eft
 00689d29.5f|
 0074b1b2.03|
 00759376.5f|
@@ -54,7 +54,7 @@
 00942913.09|
 009700f3.0d|n033a_car01.mdl
 009700f4.0d|n033a_car02.mdl
-009792ab.03|
+009792ab.03|flare.tri
 009a4454.0d|n033a_chair.mdl
 009a54a9.0d|n033a_shelf.mdl
 009c2307.06|n033a_sky_d.lt2
@@ -95,7 +95,7 @@
 00e9e869.03|
 00e9f441.6c|frg_chaff_03_cm.rcm
 00ea33c5.0d|n033a_tire_common.mdl
-00ef0f5a.03|
+00ef0f5a.03|online_map_0.tri
 00f47fd1.5f|phase_fre.la2
 00f4823e.5f|phase_ger.la2
 00f48c0d.5f|phase_ita.la2

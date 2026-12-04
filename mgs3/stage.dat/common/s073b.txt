@@ -37,6 +37,7 @@ enedrag.mtsq
 enemy.mtar
 enemy.mtsq
 fether_rpv_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

@@ -42,6 +42,7 @@ enemy.mtar
 enemy.mtsq
 feather_pca_def.rcm
 feather_red_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

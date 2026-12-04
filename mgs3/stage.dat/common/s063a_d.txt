@@ -27,6 +27,7 @@ end_def.mdl
 end_face.mtfa
 feather_pca_def.rcm
 fether_par_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -80,6 +81,8 @@ lps_def.mtar
 lps_def.mtsq
 moshinnagan.la2
 moshinnagan_0.tri
+mosinnagant_low.mtar
+mosinnagant_low.mtsq
 msnn_amo_anes_low.eft
 msnn_amo_anes_low.mdl
 msnn_low.eft

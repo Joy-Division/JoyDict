@@ -1,6 +1,10 @@
 cache.var
 cachetrans.tri
 disc3menu.bin
+menu_disk3.la2
+menu_disk3_0.tri
+menu_disk3_us.la2
+menu_disk3_us_0.tri
 scenerio.gcx
 tgs2005_logos.la2
 tgs2005_logos_0.tri

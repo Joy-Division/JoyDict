@@ -17,6 +17,8 @@ frg_soil3_cm.rcm
 frg_wood1_cm.rcm
 frg_wood2_cm.rcm
 frg_wood3_cm.rcm
+gako.mdl
+gako.tri
 grid_shd_amo_a.mdl
 grid_shd_amo_a.tri
 grid_shd_amo_b.mdl
@@ -89,6 +91,7 @@ maga.tri
 maga_page.mdl
 maga_page.tri
 ntmenu2.bin
+online_map_0.tri
 pass.raw
 phase.la2
 phase_0.tri
@@ -102,5 +105,8 @@ phase_spa.la2
 phase_spa_0.tri
 rgd5_splinter_cm.rcm
 ring_m63_cm.rcm
+scam_a.eft
+scam_a.mdl
+scam_a.tri
 scenerio.gcx
 underwater_explosion_cm.rcm

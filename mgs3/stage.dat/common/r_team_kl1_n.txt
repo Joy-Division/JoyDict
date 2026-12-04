@@ -29,6 +29,10 @@ ene_item_amdmagpouch_spe.mdl
 ene_item_amdmagpouch_spe.tri
 ene_item_knife_spe.eft
 ene_item_knife_spe.mdl
+ene_item_net_flamegun.eft
+ene_item_net_flamegun.mdl
+ene_item_net_flamegun.tri
+gako.mdl
 gave.eft
 gave.mdl
 gave.tri
@@ -170,6 +174,7 @@ maga.mdl
 maga.tri
 maga_page.cvd
 maga_page.mdl
+micr_film_a_online.mdl
 mk22.eft
 mk22.mdl
 mk22.tri
@@ -178,6 +183,7 @@ mk22_amo.mdl
 mon5.eft
 mon5.mdl
 moshinnagan_0.tri
+moshinnagan_slot.la2
 mosinnagant.mtar
 mosinnagant.mtsq
 msnn.eft
@@ -185,6 +191,8 @@ msnn.mdl
 msnn.tri
 msnn_amo_anes.eft
 msnn_amo_anes.mdl
+nt_saa.mtar
+nt_saa.mtsq
 oce_item_bere_def.mdl
 oce_item_bere_def.tri
 r_team_kl1_n.bin

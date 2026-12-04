@@ -56,6 +56,7 @@ eve_item_helmet_dmo.mdl
 eve_item_holster.eft
 eve_item_holster.mdl
 eve_naked_dmo.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

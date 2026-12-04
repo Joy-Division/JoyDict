@@ -6,6 +6,7 @@ bos_item_hair_vr_down.mdn
 bos_vr_dmo.mdn
 cachetrans.txn
 fea_def_low_dmo.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

@@ -47,6 +47,7 @@ ene_item_water_def.mdl
 ene_jyuwaki.eft
 ene_jyuwaki.mdl
 ene_jyuwaki.tri
+eve.tri
 eve_bounding_def.mdl
 eve_bounding_tac.mdl
 eve_cov_boots_dmo.mdl
@@ -61,6 +62,7 @@ eve_item_helmet_dmo.mdl
 eve_item_holster.eft
 eve_item_holster.mdl
 eve_tac_bootschange_dmo.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

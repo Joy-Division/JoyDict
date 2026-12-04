@@ -9,6 +9,7 @@ bee_dmo.txn
 cachetrans.txn
 cqck_high.mdn
 cqck_high.txn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

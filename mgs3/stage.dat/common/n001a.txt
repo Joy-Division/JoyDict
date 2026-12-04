@@ -3,6 +3,7 @@ cache.var
 cachetrans.tri
 e00_shida01_cm.rcm
 e00_shitakusa01_cm.rcm
+flare.tri
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
 frg_chaff_03_cm.rcm
@@ -21,6 +22,7 @@ n001a.geom
 n001a.nav
 null_skeleton.mdl
 null_skeleton.tri
+online_map_0.tri
 phase.la2
 phase_0.tri
 phase_fre.la2
@@ -34,5 +36,7 @@ phase_spa_0.tri
 rgd5_splinter_cm.rcm
 ring_m63_cm.rcm
 s001a_mass_tree1.mdl
+scam_a.eft
+scam_a.mdl
 scenerio.gcx
 underwater_explosion_cm.rcm

@@ -15,6 +15,7 @@ cachetrans.tri
 e00_shida01_cm.rcm
 e00_shitakusa01_cm.rcm
 feather_pca_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

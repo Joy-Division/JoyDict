@@ -42,6 +42,7 @@ enedam.mtsq
 enedrag.mtar
 enedrag.mtsq
 feather_sdl_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

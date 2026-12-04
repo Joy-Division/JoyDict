@@ -26,6 +26,7 @@ enedrag.mtar
 enedrag.mtsq
 enemy.mtar
 enemy.mtsq
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -58,6 +59,8 @@ itha_amo_low.eft
 itha_amo_low.mdl
 itha_low.eft
 itha_low.mdl
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdl
 label_amo_m16.mdl
 label_amo_mk22.mdl

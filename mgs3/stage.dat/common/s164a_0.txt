@@ -25,6 +25,7 @@ eve_item_hair_hard.tri
 eve_item_holster.eft
 eve_item_holster.mdl
 eve_item_holster.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

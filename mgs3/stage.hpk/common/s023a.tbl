@@ -4,8 +4,8 @@
 000c5b40.0e|ring_m63_cm.mdn
 000fce05.0e|oce_def_facehi.mdn
 000fce05.10|oce_def_facehi.cvd
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 001cf23b.0e|frg_soil1_cm.mdn
 001d723b.0e|frg_soil2_cm.mdn
 001df23b.0e|frg_soil3_cm.mdn
@@ -13,8 +13,8 @@
 002339f1.09|locker.mtsq
 00244317.06|s023a_sky_grade.lt2
 00244317.0e|s023a_sky_grade.mdn
-00276f74.08|
-00276f74.09|
+00276f74.08|saa_oce23a.mtar
+00276f74.09|saa_oce23a.mtsq
 0028510a.0e|amd_amo_low.mdn
 0028510a.11|amd_amo_low.eft
 002aa697.5f|duel_pause.la2
@@ -51,8 +51,8 @@
 006138ed.09|lps_def.mtsq
 006138ed.0e|lps_def.mdn
 006138ed.10|lps_def.cvd
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 00625647.0e|e00_shitakusa01_cm.mdn
 0065cf67.0e|
 0065cf67.14|
@@ -74,7 +74,7 @@
 00872d43.0e|label_grd_gad.mdn
 00888504.0e|oce_item_bere_def.mdn
 008bd716.0e|amana_petal01_cm.mdn
-009792ab.14|
+009792ab.14|flare.txn
 009a68ba.14|duel_pause_0.txn
 009c449c.08|s023a_snake.mtar
 009c449c.09|s023a_snake.mtsq
@@ -103,8 +103,8 @@
 00c6c8bd.0e|ene_item_amdmagpouch_spe.mdn
 00c6c8bd.11|ene_item_amdmagpouch_spe.eft
 00c9d117.0e|label_amo_1911.mdn
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00dadae6.0e|ibox_medicine_b_body.mdn
 00de2e1c.0e|null_skeleton.mdn
 00e1390e.0e|mak_def.mdn

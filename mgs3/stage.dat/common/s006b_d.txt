@@ -19,6 +19,8 @@ cache.var
 cachetrans.tri
 door.mtar
 door.mtsq
+dragnov_low.mtar
+dragnov_low.mtsq
 drumcan_01.mdl
 drumcan_exp_01.mdl
 duel_pause.la2
@@ -39,6 +41,7 @@ enedrag.mtar
 enedrag.mtsq
 enemy.mtar
 enemy.mtsq
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -73,6 +76,8 @@ itha_amo_low.eft
 itha_amo_low.mdl
 itha_low.eft
 itha_low.mdl
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdl
 label_amo_akm.mdl
 label_amo_mk22.mdl
@@ -88,6 +93,10 @@ label_sp_mk22.mdl
 label_weapon_akm.mdl
 locker.mtar
 locker.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_detach_low.mdl
 m63a_amo_low.eft
 m63a_amo_low.mdl

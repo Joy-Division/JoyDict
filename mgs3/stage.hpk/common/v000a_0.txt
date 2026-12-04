@@ -15,6 +15,7 @@ ciga_cigar_dmo.mdn
 cold_war.la2
 cold_war_0.txn
 cred_dmo_cm.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

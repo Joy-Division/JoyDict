@@ -52,6 +52,7 @@ enedrag.mtar
 enedrag.mtsq
 enemy.mtar
 enemy.mtsq
+flare.tri
 fly_def_cm.rcm
 fp_enemy.mtar
 fp_enemy.mtsq

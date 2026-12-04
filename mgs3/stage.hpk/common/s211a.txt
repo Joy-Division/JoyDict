@@ -12,6 +12,7 @@ eve_item_hair_hard.txn
 eve_item_holster.eft
 eve_item_holster.mdn
 eve_item_holster.txn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn
@@ -63,6 +64,8 @@ s211b_repeat_enkei.mdn
 s211b_repeat_enkei.txn
 s211b_water2.mdl
 s211b_water2.mdn
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_low.eft
 saaa_low.mdn
 sky_d_7.lt2

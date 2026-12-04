@@ -70,6 +70,8 @@ s122a_pipe.tri
 s122a_rail.mdl
 s122a_snake.mtar
 s122a_snake.mtsq
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_low.eft
 saaa_low.mdl
 scenerio.gcx
