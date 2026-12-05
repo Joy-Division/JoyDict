@@ -628,6 +628,7 @@ enewheel.mtsq
 ent_def.cvd
 ent_def.mdn
 ent_def.txn
+etc.txn
 eva_cqc.mtar
 eva_cqc.mtsq
 eva_drag.mtar

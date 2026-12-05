@@ -57,6 +57,7 @@ cqck_high.mdn
 cqck_high.txn
 davy_barrel_dmo.eft
 e00_shitakusa01_cm.mdn
+etc.txn
 flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
