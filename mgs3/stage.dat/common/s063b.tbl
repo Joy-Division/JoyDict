@@ -12,8 +12,8 @@
 00141b54.09|enecqc.mtsq
 00141d5e.08|enedam.mtar
 00141d5e.09|enedam.mtsq
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 00180720.02|scenerio.gcx
 0018c9e7.69|stname_s061a_alp_ovl.img
 001bd939.0d|s063a0.mdl
@@ -52,8 +52,8 @@
 0034cce9.69|stname_s063a_j_alp_ovl.img
 0034cd69.69|stname_s064a_j_alp_ovl.img
 0034cde9.69|stname_s065a_j_alp_ovl.img
-0035945b.08|
-0035945b.09|
+0035945b.08|dragnov_low.mtar
+0035945b.09|dragnov_low.mtsq
 00373d8c.0d|label_amo_m16.mdl
 00373dcd.0d|label_amo_m37.mdl
 00373e29.0d|label_amo_m63.mdl
@@ -94,8 +94,8 @@
 005bbe94.0d|Russian_Oyster_Mushroom.mdl
 005c6f46.0d|sna_hair_weight_dmo.mdl
 005c6f46.11|sna_hair_weight_dmo.eft
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 0062196b.68|cache.var
 00640b0d.0d|label_weapon_svd.mdl
 00730311.03|
@@ -135,7 +135,7 @@
 008f8136.09|
 009461f3.0d|akkf_low.mdl
 009461f3.11|akkf_low.eft
-009792ab.03|
+009792ab.03|flare.tri
 0098c9e7.69|stname_s065a_alp_ovl.img
 009d1246.6c|frg_wood1_cm.rcm
 009d9246.6c|frg_wood2_cm.rcm
@@ -168,8 +168,8 @@
 00d48b93.0d|scop_ene_low.mdl
 00d48b93.11|scop_ene_low.eft
 00d56ac5.0d|s063a_thin_tree1.mdl
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00d913c7.0d|ibox_weapon_sp_body.mdl
 00d9ea93.0d|label_sp_m16.mdl
 00dadae4.0d|ibox_medicine_a_body.mdl

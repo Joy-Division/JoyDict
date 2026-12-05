@@ -7,6 +7,7 @@ amana_petal01_cm.mdn
 cachetrans.txn
 e00_shida01_cm.mdn
 feather_pca_def.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn
@@ -58,6 +59,10 @@ pca_def.mtar
 pca_def.mtsq
 rgd5_splinter_cm.mdn
 ring_m63_cm.mdn
+rope_pendulum.mtar
+rope_pendulum.mtsq
+rope_suspend.mtar
+rope_suspend.mtsq
 s005a_tsuribashi_rope_1m_sh.mdn
 s044a_light_1.mdn
 s051a.geom

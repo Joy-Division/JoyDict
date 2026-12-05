@@ -7,8 +7,11 @@ demotheater1.mdl
 demotheater1.tri
 demotheater_back.mdl
 demotheater_back.tri
+demotheater_category.tri
 demotheater_florgrid.mdl
 demotheater_florgrid.tri
+demotheater_image0.tri
+demotheater_image1.tri
 demotheater_realshadow.mdl
 demotheater_realshadow.tri
 fly_def_cm.rcm
@@ -40,6 +43,7 @@ phase_spa_0.tri
 rgd5_splinter_cm.rcm
 ring_m63_cm.rcm
 scenerio.gcx
+secrettheater_image.tri
 slig.mdl
 slig.tri
 sna_bounding_def_dmo.mdl

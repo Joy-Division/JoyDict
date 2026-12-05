@@ -31,6 +31,10 @@ ene_item_holst_def.eft
 ene_item_holst_def.mdl
 ene_item_knife_spe.eft
 ene_item_knife_spe.mdl
+ene_item_net_flamegun.eft
+ene_item_net_flamegun.mdl
+ene_item_net_flamegun.tri
+gako.mdl
 gave.eft
 gave.mdl
 gave.tri
@@ -172,6 +176,7 @@ maga.mdl
 maga.tri
 maga_page.cvd
 maga_page.mdl
+micr_film_a_online.mdl
 mk22.eft
 mk22.mdl
 mk22.tri
@@ -180,6 +185,7 @@ mk22_amo.mdl
 mon5.eft
 mon5.mdl
 moshinnagan_0.tri
+moshinnagan_slot.la2
 mosinnagant.mtar
 mosinnagant.mtsq
 msnn.eft

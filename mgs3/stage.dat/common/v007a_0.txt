@@ -7,6 +7,7 @@ bos_vr_dmo.mdl
 cache.var
 cachetrans.tri
 fea_def_low_dmo.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

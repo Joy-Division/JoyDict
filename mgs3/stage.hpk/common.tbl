@@ -323,8 +323,8 @@
 0017434f.0e|eve_item_hair_hard.mdn
 0017434f.11|eve_item_hair_hard.eft
 0017434f.14|eve_item_hair_hard.txn
-00175133.08|
-00175133.09|
+00175133.08|m63_amo_low.mtar
+00175133.09|m63_amo_low.mtsq
 00179318.0e|s201a_kakiwari1.mdn
 00179318.14|s201a_kakiwari1.txn
 0018049c.0e|eve_cov_hair_nosim.mdn
@@ -574,7 +574,7 @@
 0026737c.0e|oce_bull.mdn
 0026737c.14|oce_bull.txn
 002678cc.10|sna_def_vr_dmo.cvd
-00267ab7.15|
+00267ab7.15|thu_item_glove_drop_left.van
 00267dee.0e|srr_boad.mdn
 0026e791.6e|programdir_by.raw
 0026fd30.0e|sok_coat.mdn
@@ -586,8 +586,8 @@
 00273699.06|sky_d_4a.lt2
 002736f9.06|sky_d_7a.lt2
 00276826.0e|bk_ironL2_cm.mdn
-00276f74.08|
-00276f74.09|
+00276f74.08|saa_oce23a.mtar
+00276f74.09|saa_oce23a.mtsq
 00277e9a.08|sna_door.mtar
 00277e9a.09|sna_door.mtsq
 0027b639.06|sky_e_1a.lt2
@@ -714,7 +714,7 @@
 00313b5f.0e|vip_def.mdn
 00313b5f.10|vip_def.cvd
 00313b5f.14|vip_def.txn
-003159d9.15|
+003159d9.15|thu_item_glove_drop_right.van
 00315a5d.0e|bos_item_hair_vr_down.mdn
 00315a5d.11|bos_item_hair_vr_down.eft
 0031c440.0d|s151a_riversplash1.mdl
@@ -812,8 +812,8 @@
 00356eb0.0e|s111a_s091a_b.mdn
 00356ebe.0e|s111a_s091a_p.mdn
 003592cc.5f|phase.la2
-0035945b.08|
-0035945b.09|
+0035945b.08|dragnov_low.mtar
+0035945b.09|dragnov_low.mtsq
 0035a085.0e|bos_item_hair_ss_mant.mdn
 0035a085.11|bos_item_hair_ss_mant.eft
 0035ded2.69|icon_wep_m16_alp_ovl.img
@@ -1064,8 +1064,8 @@
 004139d2.09|pca_def.mtsq
 004139d2.0e|pca_def.mdn
 004139d2.10|pca_def.cvd
-004140a9.08|
-004140a9.09|
+004140a9.08|saa_eva.mtar
+004140a9.09|saa_eva.mtsq
 0041443a.0e|med_item_headphon.mdn
 0041443a.11|med_item_headphon.eft
 004144f6.0e|ibox_cage_body.mdn
@@ -1672,8 +1672,8 @@
 006151e0.0e|eve_damage.mdn
 006151e0.10|eve_damage.cvd
 006151e0.14|eve_damage.txn
-00615a06.08|
-00615a06.09|
+00615a06.08|m63_low.mtar
+00615a06.09|m63_low.mtsq
 00618308.0e|sna_naked_vr_dmo.mdn
 0061d71e.0e|s032b_realshadow_0.mdn
 0061d71e.14|s032b_realshadow_0.txn
@@ -2214,8 +2214,8 @@
 0085f26a.0d|s032a_refwater02.mdl
 0085f26a.0e|s032a_refwater02.mdn
 008604b8.0e|micr_film_a_dmo.mdn
-0086327c.08|
-0086327c.09|
+0086327c.08|rope_pendulum.mtar
+0086327c.09|rope_pendulum.mtsq
 00868353.06|s022a_d_inside.lt2
 0086c725.0e|bos_item_hair_ss.mdn
 0086c725.11|bos_item_hair_ss.eft
@@ -2500,7 +2500,7 @@
 0097522a.14|will_arrow.txn
 00975d8f.0e|label_bdu_snk.mdn
 00976826.0e|bk_ironS2_cm.mdn
-009792ab.14|
+009792ab.14|flare.txn
 00981a69.0e|rgd5_body.mdn
 00981a69.10|rgd5_body.cvd
 00981a69.11|rgd5_body.eft
@@ -3108,8 +3108,8 @@
 00bad041.0e|s163a_mark.mdn
 00bad041.14|s163a_mark.txn
 00bae01c.14|memcard_0.txn
-00baf5dc.08|
-00baf5dc.09|
+00baf5dc.08|mosinnagant_low.mtar
+00baf5dc.09|mosinnagant_low.mtsq
 00bb332a.11|ene_item_efhook_fph.eft
 00bb349c.08|s111a_snake.mtar
 00bb349c.09|s111a_snake.mtsq
@@ -3433,8 +3433,8 @@
 00d1dcfa.6e|music_byB.raw
 00d1dcfb.6e|music_byC.raw
 00d1dcfc.6e|music_byD.raw
-00d1f29f.08|
-00d1f29f.09|
+00d1f29f.08|rope_suspend.mtar
+00d1f29f.09|rope_suspend.mtsq
 00d209e6.14|telop_gunship_0.txn
 00d23ce6.0e|s221a_p1_ground.mdn
 00d2d8e2.0e|s071a_e_com_e_cloud1.mdn
@@ -3520,8 +3520,8 @@
 00d81b17.0e|trap_pitfall_pick02.mdn
 00d862dd.0e|eve_item_rboots_dmo.mdn
 00d89049.69|icon_wep_rattrap_alp_ovl.img
-00d89770.08|
-00d89770.09|
+00d89770.08|ithaca_low.mtar
+00d89770.09|ithaca_low.mtsq
 00d8a0c1.5f|anaesthesia.la2
 00d8a707.0e|ads_item_hair_dmo.mdn
 00d8a707.11|ads_item_hair_dmo.eft

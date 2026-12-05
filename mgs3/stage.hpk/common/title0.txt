@@ -1,6 +1,7 @@
 amana_petal01_cm.mdn
 cachetrans.txn
 e00_shitakusa01_cm.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

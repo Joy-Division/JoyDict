@@ -47,6 +47,7 @@ enedrag.mtsq
 enemy.mtar
 enemy.mtsq
 fether_rpv_def.rcm
+flare.tri
 fly_def_cm.rcm
 fp_enemy.mtar
 fp_enemy.mtsq

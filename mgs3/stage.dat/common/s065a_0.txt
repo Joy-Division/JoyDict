@@ -12,6 +12,7 @@ end_dead_dmo.mdl
 end_def_dmo.mdl
 end_gilly_cm.rcm
 end_item_tooth.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

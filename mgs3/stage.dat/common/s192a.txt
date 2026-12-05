@@ -169,6 +169,8 @@ s192a_water1.mdl
 s192a_water2.mdl
 s192a_water_drop.cvd
 s192a_water_drop.mdl
+saa_eva.mtar
+saa_eva.mtsq
 saaa_low.eft
 saaa_low.mdl
 scenerio.gcx

@@ -161,6 +161,8 @@ s192a_water2.mdn
 s192a_water_drop.cvd
 s192a_water_drop.mdl
 s192a_water_drop.mdn
+saa_eva.mtar
+saa_eva.mtsq
 saaa_low.eft
 saaa_low.mdn
 scop_ene_low.eft

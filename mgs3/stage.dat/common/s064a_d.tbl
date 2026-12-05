@@ -100,7 +100,7 @@
 00875fad.03|label_grd_stn.tri
 00875fad.0d|label_grd_stn.mdl
 008bd716.6c|amana_petal01_cm.rcm
-009792ab.03|
+009792ab.03|flare.tri
 0098c9e7.69|stname_s065a_alp_ovl.img
 009a68ba.03|duel_pause_0.tri
 009d1246.6c|frg_wood1_cm.rcm
@@ -120,8 +120,8 @@
 00b44a0b.0d|grid_shd_medicine.mdl
 00b46968.6c|fly_def_cm.rcm
 00b72443.6c|doracaena2_cm.rcm
-00baf5dc.08|
-00baf5dc.09|
+00baf5dc.08|mosinnagant_low.mtar
+00baf5dc.09|mosinnagant_low.mtsq
 00bcb7aa.6c|frg_leaf1_cm.rcm
 00bd37aa.6c|frg_leaf2_cm.rcm
 00be8724.0d|ibox_amo_a_body.mdl

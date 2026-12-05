@@ -173,6 +173,8 @@ s191a_wood_pieceL_cm.rcm
 s191a_wood_pieceM_cm.rcm
 s191a_wood_pieceS_cm.rcm
 s191b.bin
+saa_eva.mtar
+saa_eva.mtsq
 saaa_low.eft
 saaa_low.mdl
 scenerio.gcx

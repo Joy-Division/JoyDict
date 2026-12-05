@@ -18,6 +18,7 @@ ene_item_efbelt_fph.eft
 ene_item_efhook_fph.eft
 ene_item_hook_fph.mdl
 feather_pca_def.rcm
+flare.tri
 fly_def_cm.rcm
 fp_enemy.mtar
 fp_enemy.mtsq

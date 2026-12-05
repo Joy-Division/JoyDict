@@ -8,6 +8,8 @@ amdr_low.mdn
 cachetrans.txn
 door.mtar
 door.mtsq
+dragnov_low.mtar
+dragnov_low.mtsq
 drumcan_01.mdn
 drumcan_exp_01.mdn
 e00_shitakusa01_cm.mdn
@@ -26,6 +28,7 @@ enedrag.mtar
 enedrag.mtsq
 enemy.mtar
 enemy.mtsq
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn
@@ -65,6 +68,8 @@ itha_amo_low.eft
 itha_amo_low.mdn
 itha_low.eft
 itha_low.mdn
+ithaca_low.mtar
+ithaca_low.mtsq
 label_amo_1911.mdn
 label_amo_akm.mdn
 label_amo_mk22.mdn
@@ -83,6 +88,10 @@ label_sp_mk22.mdn
 label_weapon_akm.mdn
 locker.mtar
 locker.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_detach_low.mdn
 m63a_amo_low.eft
 m63a_amo_low.mdn

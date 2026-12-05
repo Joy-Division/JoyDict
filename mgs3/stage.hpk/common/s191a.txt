@@ -108,6 +108,8 @@ s191a_water_drop.txn
 s191a_wood_pieceL_cm.mdn
 s191a_wood_pieceM_cm.mdn
 s191a_wood_pieceS_cm.mdn
+saa_eva.mtar
+saa_eva.mtsq
 saaa_low.eft
 saaa_low.mdn
 sky_d_6.mdn

@@ -83,8 +83,8 @@
 0084557e.0e|grid_shd_uniform.mdn
 0084557e.14|grid_shd_uniform.txn
 00857240.0e|rgd5_splinter_cm.mdn
-0086327c.08|
-0086327c.09|
+0086327c.08|rope_pendulum.mtar
+0086327c.09|rope_pendulum.mtsq
 0089a063.0e|trap_hungman_short.mdn
 008bd716.0e|amana_petal01_cm.mdn
 008f8136.08|
@@ -93,7 +93,7 @@
 0092b508.0e|ibox_magazine_body.mdn
 009707ad.0e|trap_pitfall_leaf50.mdn
 0097522a.0e|will_arrow.mdn
-009792ab.14|
+009792ab.14|flare.txn
 009d1246.0e|frg_wood1_cm.mdn
 009d9246.0e|frg_wood2_cm.mdn
 009e1246.0e|frg_wood3_cm.mdn
@@ -128,8 +128,8 @@
 00ca786d.0e|trap_pendulum1.mdn
 00ca786f.0e|trap_pendulum3.mdn
 00cd8c8e.0e|trap_pendulum1_with_wor.mdn
-00d1f29f.08|
-00d1f29f.09|
+00d1f29f.08|rope_suspend.mtar
+00d1f29f.09|rope_suspend.mtsq
 00d6b52e.0e|trap_pendulum1_anchor.mdn
 00d6b52e.14|trap_pendulum1_anchor.txn
 00d81b15.0e|trap_pitfall_pick00.mdn

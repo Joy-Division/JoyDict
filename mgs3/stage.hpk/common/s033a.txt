@@ -15,6 +15,7 @@ ene_item_beltlink_fph.txn
 ene_item_efbelt_fph.eft
 ene_item_efhook_fph.eft
 ene_item_hook_fph.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

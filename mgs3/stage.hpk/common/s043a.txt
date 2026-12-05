@@ -40,6 +40,7 @@ enemy.mtar
 enemy.mtsq
 enewheel.mtar
 enewheel.mtsq
+flare.txn
 fly_def_cm.mdn
 fp_enemy.mtar
 fp_enemy.mtsq

@@ -56,6 +56,7 @@ eve_item_helmet_dmo.mdn
 eve_item_holster.eft
 eve_item_holster.mdn
 eve_tac_bootschange_dmo.mdn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

@@ -19,6 +19,7 @@ n032a.geom
 n032a.nav
 null_skeleton.mdl
 null_skeleton.tri
+online_map_0.tri
 phase.la2
 phase_0.tri
 phase_fre.la2
@@ -31,5 +32,7 @@ phase_spa.la2
 phase_spa_0.tri
 rgd5_splinter_cm.rcm
 ring_m63_cm.rcm
+scam_a.eft
+scam_a.mdl
 scenerio.gcx
 underwater_explosion_cm.rcm

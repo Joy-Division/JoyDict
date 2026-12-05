@@ -14,6 +14,7 @@ crb_def.txn
 ent_def.cvd
 ent_def.mdn
 ent_def.txn
+flare.txn
 fly_def_cm.mdn
 frg_chaff_01_cm.mdn
 frg_chaff_02_cm.mdn

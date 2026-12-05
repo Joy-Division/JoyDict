@@ -31,6 +31,7 @@ fea_item_hair.mdl
 fear.mtar
 fear.mtsq
 feather_pca_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

@@ -22,6 +22,7 @@ ed_history_kor.la2
 ed_history_kor_0.tri
 ed_history_spa.la2
 ed_history_spa_0.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

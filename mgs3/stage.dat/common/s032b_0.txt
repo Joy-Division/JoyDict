@@ -10,6 +10,7 @@ cache.var
 cachetrans.tri
 cqck_high.mdl
 cqck_high.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

@@ -22,6 +22,7 @@ ene_item_hook_fph.mdn
 enehind_pl.mtar
 enehind_pl.mtsq
 feather_pca_def.mdn
+flare.txn
 fly_def_cm.mdn
 fp_enemy.mtar
 fp_enemy.mtsq

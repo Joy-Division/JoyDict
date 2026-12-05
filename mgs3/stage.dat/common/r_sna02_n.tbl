@@ -62,7 +62,7 @@
 00335085.0d|
 00335085.11|
 003468fb.03|rpg7_0.tri
-003511cf.0d|
+003511cf.0d|gako.mdl
 00351325.03|gave.tri
 00351325.0d|gave.mdl
 00351325.11|gave.eft
@@ -186,7 +186,7 @@
 006bc12e.09|sna_wp_knife.mtsq
 006c745a.08|sna_wp_m16a1.mtar
 006c745a.09|sna_wp_m16a1.mtsq
-006c753d.0d|
+006c753d.0d|micr_film_a_online.mdl
 0073f822.0d|grid_shd_amo_a.mdl
 0073f823.0d|grid_shd_amo_b.mdl
 0074c85d.0d|svdd_amo.mdl
@@ -268,9 +268,9 @@
 00a3a885.69|icon_itm_cage_alp_ovl.img
 00a4aedb.69|icon_itm_nvg_alp_ovl.img
 00a64d9b.6c|bull_dshk_cm.rcm
-00a6f2bc.03|
-00a6f2bc.0d|
-00a6f2bc.11|
+00a6f2bc.03|ene_item_net_flamegun.tri
+00a6f2bc.0d|ene_item_net_flamegun.mdl
+00a6f2bc.11|ene_item_net_flamegun.eft
 00acdea9.69|icon_wep_akm_alp_ovl.img
 00af839e.5f|dragunov.la2
 00b0c5f9.03|sna_bounding_def_dmo.tri
@@ -355,4 +355,4 @@
 00f6de43.6e|
 00fa2962.69|icon_wep_claymore_alp_ovl.img
 00fc3b75.0d|label_grd_wp.mdl
-00fc4940.5f|
+00fc4940.5f|moshinnagan_slot.la2

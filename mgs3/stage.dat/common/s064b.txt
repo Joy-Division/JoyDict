@@ -13,6 +13,8 @@ crab_def.mtsq
 crb_def.cvd
 crb_def.mdl
 doracaena2_cm.rcm
+dragnov_low.mtar
+dragnov_low.mtsq
 e00_shitakusa01_cm.rcm
 ene_item_amdmagpouch_spe.eft
 ene_item_amdmagpouch_spe.mdl
@@ -29,6 +31,7 @@ enedrag.mtsq
 enemy.mtar
 enemy.mtsq
 fether_par_def.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -68,6 +71,10 @@ label_sp_m16.mdl
 label_sp_mk22.mdl
 locker.mtar
 locker.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_detach_low.mdl
 m63a_amo_low.eft
 m63a_amo_low.mdl

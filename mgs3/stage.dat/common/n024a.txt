@@ -36,6 +36,7 @@ n024a.geom
 n024a.nav
 null_skeleton.mdl
 null_skeleton.tri
+online_map_0.tri
 phase.la2
 phase_0.tri
 phase_fre.la2
@@ -84,6 +85,8 @@ s053a_window_frg2_cm.rcm
 s053a_wood_chair.mdl
 s062a_window_brk_prt_0.rcm
 s062a_window_brk_prt_1.rcm
+scam_a.eft
+scam_a.mdl
 scenerio.gcx
 sky_d_4.lt2
 underwater_explosion_cm.rcm

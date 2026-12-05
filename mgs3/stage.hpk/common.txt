@@ -451,6 +451,8 @@ door_light_yellow.mdn
 door_meca.mdn
 doracaena1_cm.mdn
 doracaena2_cm.mdn
+dragnov_low.mtar
+dragnov_low.mtsq
 dron.mdn
 dron_body.mdn
 dron_body.txn
@@ -729,6 +731,7 @@ feather_red_def.mdn
 feather_sdl_def.mdn
 fether_par_def.mdn
 fether_rpv_def.mdn
+flare.txn
 fly_def_cm.mdn
 fly_paper.mdn
 fly_paper.txn
@@ -1095,6 +1098,8 @@ itha_high.mdn
 itha_low.eft
 itha_low.mdn
 itha_low.txn
+ithaca_low.mtar
+ithaca_low.mtsq
 ivan_corps_face.mtfa
 ivn_def.cvd
 ivn_def.mdn
@@ -1273,6 +1278,10 @@ m16a_amo.eft
 m16a_amo.mdn
 m16a_high.eft
 m450_040_p030_013_oce.img
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_detach.mdn
 m63a_amo_detach_low.mdn
 m63a_amo_high.mdn
@@ -1396,6 +1405,8 @@ monitor_demo.la2
 monitor_demo_0.txn
 moshinnagan.la2
 moshinnagan_0.txn
+mosinnagant_low.mtar
+mosinnagant_low.mtsq
 motion_director.raw
 motion_director_cam.raw
 msa_def.cvd
@@ -1564,6 +1575,10 @@ rgd5_lever.mdn
 rgd5_pin.mdn
 rgd5_splinter_cm.mdn
 ring_m63_cm.mdn
+rope_pendulum.mtar
+rope_pendulum.mtsq
+rope_suspend.mtar
+rope_suspend.mtsq
 rpg7_high.mdn
 rpg7_high.txn
 rpg7_low.eft
@@ -2842,6 +2857,10 @@ s223a_d.lt2
 s223a_realshadow_0.mdn
 s223a_sky.mdn
 s223a_sky_d.lt2
+saa_eva.mtar
+saa_eva.mtsq
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_body_dmo.mdn
 saaa_bullin_dmo.mdn
 saaa_cyl_dmo.mdn
@@ -3431,6 +3450,8 @@ thu_def_cord.cvd
 thu_def_cord.mdn
 thu_def_dmo.mdn
 thu_item_bull.mdn
+thu_item_glove_drop_left.van
+thu_item_glove_drop_right.van
 thunder.mtar
 thunder.mtsq
 time_paradox.la2

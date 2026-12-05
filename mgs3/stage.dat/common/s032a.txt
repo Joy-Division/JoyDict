@@ -25,6 +25,7 @@ crb_def.tri
 ent_def.cvd
 ent_def.mdl
 ent_def.tri
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

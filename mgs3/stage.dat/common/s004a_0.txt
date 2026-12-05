@@ -58,6 +58,7 @@ cqck_high.mdl
 cqck_high.tri
 davy_barrel_dmo.eft
 e00_shitakusa01_cm.rcm
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm

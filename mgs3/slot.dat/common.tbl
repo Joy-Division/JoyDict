@@ -232,7 +232,7 @@
 0022deda.03|rd_eqi_smkgrd.tri
 00235ed5.03|
 002360b8.03|
-00238057.03|
+00238057.03|sv_cure.tri
 00238cf4.5f|get_new_items.la2
 0024a083.03|gave_custom.tri
 0024c635.03|pipo_gun.tri
@@ -1244,7 +1244,7 @@
 00fb6c8c.0d|shag_jet_dmo.mdl
 00fba63b.03|rd_eqi_cig_spry.tri
 00fc3e9f.03|rd_ch_end_chair.tri
-00fc4940.5f|
+00fc4940.5f|moshinnagan_slot.la2
 00fc4b3a.03|rd_ani_marunsyaku.tri
 00fc64d1.08|sna_wp_torch.mtar
 00fc64d1.09|sna_wp_torch.mtsq

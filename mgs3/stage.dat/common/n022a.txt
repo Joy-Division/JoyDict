@@ -1,5 +1,6 @@
 cache.var
 cachetrans.tri
+flare.tri
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
 frg_chaff_03_cm.rcm
@@ -15,6 +16,7 @@ n022a.geom
 n022a.nav
 null_skeleton.mdl
 null_skeleton.tri
+online_map_0.tri
 phase.la2
 phase_0.tri
 phase_fre.la2
@@ -42,6 +44,8 @@ s073a_m_com_distantview1_1.mdl
 s073a_p_com_distantview1_3.mdl
 s073a_p_com_distantview1_4.mdl
 s073a_u_obj1.mdl
+scam_a.eft
+scam_a.mdl
 scenerio.gcx
 sky_d_5.mdl
 sky_e_3.mdl

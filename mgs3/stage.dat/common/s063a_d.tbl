@@ -119,7 +119,7 @@
 008f498f.0d|s063a_for_duel.mdl
 008f8136.08|
 008f8136.09|
-009792ab.03|
+009792ab.03|flare.tri
 0098c9e7.69|stname_s065a_alp_ovl.img
 009a68ba.03|duel_pause_0.tri
 009d1246.6c|frg_wood1_cm.rcm
@@ -141,8 +141,8 @@
 00b46968.6c|fly_def_cm.rcm
 00b587e8.0d|s063a_door.mdl
 00b6a443.6c|doracaena1_cm.rcm
-00baf5dc.08|
-00baf5dc.09|
+00baf5dc.08|mosinnagant_low.mtar
+00baf5dc.09|mosinnagant_low.mtsq
 00bcb7aa.6c|frg_leaf1_cm.rcm
 00bd37aa.6c|frg_leaf2_cm.rcm
 00be8724.0d|ibox_amo_a_body.mdl

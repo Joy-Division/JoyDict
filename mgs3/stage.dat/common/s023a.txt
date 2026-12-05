@@ -17,6 +17,7 @@ ene_item_knife_spe.eft
 ene_item_knife_spe.mdl
 ene_spe.cvd
 ene_spe.mdl
+flare.tri
 fly_def_cm.rcm
 frg_chaff_01_cm.rcm
 frg_chaff_02_cm.rcm
@@ -47,6 +48,8 @@ itha_amo_low.eft
 itha_amo_low.mdl
 itha_low.eft
 itha_low.mdl
+ithaca_low.mtar
+ithaca_low.mtsq
 kng_def.cvd
 kng_def.mdl
 ko_bee_cls_cm.rcm
@@ -63,6 +66,10 @@ lps_def.cvd
 lps_def.mdl
 lps_def.mtar
 lps_def.mtsq
+m63_amo_low.mtar
+m63_amo_low.mtsq
+m63_low.mtar
+m63_low.mtsq
 m63a_amo_low.eft
 m63a_amo_low.mdl
 m63a_low.eft
@@ -108,6 +115,8 @@ s023a_tenboudai.mdl
 s023a_thin_tree1.mdl
 s023a_tree_ne.mdl
 s023a_unit_tree1.mdl
+saa_oce23a.mtar
+saa_oce23a.mtsq
 saaa_low.eft
 saaa_low.mdl
 scenerio.gcx

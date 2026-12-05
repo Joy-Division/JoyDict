@@ -437,6 +437,7 @@ mlk_def.mdl
 mlk_def.tri
 mon5.tri
 moshinnagan_0.tri
+moshinnagan_slot.la2
 mosinnagant.mtar
 mosinnagant.mtsq
 msa_cap.mtar
@@ -970,6 +971,7 @@ spyr_radio_open_dmo.mdl
 start_warning.la2
 start_warning_0.tri
 stun_sv.tri
+sv_cure.tri
 sv_eve.mtar
 sv_eve.mtsq
 sv_eve001.mtar
