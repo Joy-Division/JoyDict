@@ -868,6 +868,7 @@ gpi_item_headphon.mdn
 gps_def.cvd
 gps_def.mdn
 gr_bottle.mdn
+gra.txn
 gra_dead_dmo.mdn
 gra_dead_foot_cap.mdn
 gra_dead_hasshinki.mdn

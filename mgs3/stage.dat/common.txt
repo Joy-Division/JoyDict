@@ -993,6 +993,7 @@ gpi_item_headphon.tri
 gps_def.cvd
 gps_def.mdl
 gr_bottle.mdl
+gra.tri
 gra_dead_dmo.mdl
 gra_dead_foot_cap.mdl
 gra_dead_hasshinki.mdl

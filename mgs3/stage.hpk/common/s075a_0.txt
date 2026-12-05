@@ -71,6 +71,7 @@ frg_wood1_cm.mdn
 frg_wood2_cm.mdn
 frg_wood3_cm.mdn
 gg_light1.mdn
+gra.txn
 gra_dead_dmo.mdn
 gra_dead_foot_cap.mdn
 gra_dead_hasshinki.mdn

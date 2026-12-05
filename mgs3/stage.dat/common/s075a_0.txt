@@ -85,6 +85,7 @@ gg_obstacle1.mdl
 gg_speaker.mdl
 gg_tank.mdl
 gg_tower.mdl
+gra.tri
 gra_dead_dmo.mdl
 gra_dead_foot_cap.mdl
 gra_dead_hasshinki.mdl
