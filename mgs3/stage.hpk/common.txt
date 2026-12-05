@@ -2953,6 +2953,7 @@ sig_def_dmo.mdn
 sir_def.cvd
 sir_def.mdn
 sir_def_last_dmo.mdn
+sky.txn
 sky_d_0.lt2
 sky_d_0.mdn
 sky_d_0.txn

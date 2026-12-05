@@ -3886,6 +3886,7 @@ sig_def_dmo.mdl
 sir_def.cvd
 sir_def.mdl
 sir_def_last_dmo.mdl
+sky.tri
 sky_d_0.lt2
 sky_d_0.mdl
 sky_d_0.tri

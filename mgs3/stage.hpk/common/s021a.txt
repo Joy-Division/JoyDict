@@ -108,6 +108,7 @@ s021a_swamp2.mdl
 s021a_swamp2.mdn
 scop_ene_low.eft
 scop_ene_low.mdn
+sky.txn
 sky_d_1.lt2
 sky_d_1.mdn
 sna_barbedwire.mtar

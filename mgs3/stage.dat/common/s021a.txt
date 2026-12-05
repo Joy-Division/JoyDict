@@ -128,6 +128,7 @@ s021a_uro1.mdl
 scenerio.gcx
 scop_ene_low.eft
 scop_ene_low.mdl
+sky.tri
 sky_d_1.lt2
 sky_d_1.mdl
 sna_barbedwire.mtar

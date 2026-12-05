@@ -68,6 +68,7 @@ s191a_water_drop.cvd
 s191a_water_drop.mdn
 saaa_high.mdn
 scr_suiteki1.cvd
+sky.txn
 sky_d_6.mdn
 sky_d_6_rain.lt2
 sky_d_7.lt2

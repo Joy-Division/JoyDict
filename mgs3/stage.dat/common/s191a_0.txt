@@ -111,6 +111,7 @@ saaa_high.mdl
 saaa_high.tri
 scenerio.gcx
 scr_suiteki1.cvd
+sky.tri
 sky_d_6.mdl
 sky_d_6.tri
 sky_d_6_rain.lt2
