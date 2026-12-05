@@ -94,6 +94,7 @@ s006a_room_parts1.mdl
 s006a_small_tree2.mdl
 s006a_wbox1.mdl
 saru_board.mdl
+saru_board.tri
 saru_board_e.mdl
 saru_board_e.tri
 saru_board_k.mdl
@@ -118,6 +119,7 @@ sna_locker.mtar
 sna_locker.mtsq
 sna_locker.var
 sru_fire.mdl
+sru_fire.tri
 sru_item_branch_l.mdl
 sru_item_branch_l.tri
 sru_item_branch_r.mdl
@@ -134,8 +136,11 @@ sru_item_lamp.tri
 sru_item_loupe.mdl
 sru_item_loupe.tri
 sru_leaf.mdl
+sru_leaf.tri
 sru_snow.mdl
+sru_snow.tri
 sru_water.mdl
+sru_water.tri
 stname_saru03_alp_ovl.img
 stname_saru03_f_alp_ovl.img
 stname_saru03_g_alp_ovl.img

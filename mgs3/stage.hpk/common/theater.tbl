@@ -17,7 +17,7 @@
 005c6f46.14|sna_hair_weight_dmo.txn
 005e90e3.0e|demotheater1.mdn
 005e90e3.14|demotheater1.txn
-0067d2d6.14|
+0067d2d6.14|secrettheater_image.txn
 00695f92.0e|frg_glass_01_cm.mdn
 0069df92.0e|frg_glass_02_cm.mdn
 0069fffa.0e|demotheater_florgrid.mdn
@@ -27,13 +27,13 @@
 00857240.0e|rgd5_splinter_cm.mdn
 0092f485.06|demotheater.lt2
 0094a68a.5f|demo_theater.la2
-0099da78.14|
+0099da78.14|demotheater_category.txn
 009a3662.14|demo_theater_0.txn
 009d1246.0e|frg_wood1_cm.mdn
 009d9246.0e|frg_wood2_cm.mdn
 009e1246.0e|frg_wood3_cm.mdn
-00a66e00.14|
-00a66e01.14|
+00a66e00.14|demotheater_image0.txn
+00a66e01.14|demotheater_image1.txn
 00b0c5f9.0e|sna_bounding_def_dmo.mdn
 00b0c5f9.14|sna_bounding_def_dmo.txn
 00b44a0b.0e|grid_shd_medicine.mdn

@@ -80,7 +80,7 @@
 0001a224.08|end.mtar
 0001a224.09|end.mtsq
 0001a2e3.14|
-0001a325.14|
+0001a325.14|eve.txn
 0001aaa1.14|
 0001ad68.14|
 0001c08b.08|mak.mtar
@@ -1771,7 +1771,7 @@
 0065fadb.69|icon_wep_stung_alp_ovl.img
 00670a0d.0e|s121a_fueltank.mdn
 0067b74b.0e|spyr_radio_cover_realshadow_dmo.mdn
-0067d2d6.14|
+0067d2d6.14|secrettheater_image.txn
 00681697.0e|vva_nozzle.mdn
 00681697.14|vva_nozzle.txn
 00683172.0e|ast_def_dmo.mdn
@@ -2573,7 +2573,7 @@
 0099b3cd.0e|maga_page.mdn
 0099b3cd.10|maga_page.cvd
 0099d6b5.0e|scop_demo.mdn
-0099da78.14|
+0099da78.14|demotheater_category.txn
 009a2d69.06|s181a_d.lt2
 009a2d71.06|s081a_n.lt2
 009a349c.08|s001a_snake.mtar
@@ -2791,8 +2791,8 @@
 00a63ace.0e|ural_mater_bone_dmo.mdn
 00a64d9b.0e|bull_dshk_cm.mdn
 00a651ce.0e|fur_def_low.mdn
-00a66e00.14|
-00a66e01.14|
+00a66e00.14|demotheater_image0.txn
+00a66e01.14|demotheater_image1.txn
 00a67d99.0e|feather_pca_def.mdn
 00a6e093.0e|bug_a_dmo.mdn
 00a6e283.08|sna_theboss.mtar

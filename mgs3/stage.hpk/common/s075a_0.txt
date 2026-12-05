@@ -42,6 +42,7 @@ ene_item_water_def.mdn
 ene_jyuwaki.eft
 ene_jyuwaki.mdn
 ene_jyuwaki.txn
+eve.txn
 eve_bounding_def.mdn
 eve_bounding_tac.mdn
 eve_cov_boots_dmo.mdn

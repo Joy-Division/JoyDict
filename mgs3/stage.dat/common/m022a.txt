@@ -83,6 +83,7 @@ s022a_unittree.mdl
 s062a_door_pieceA.rcm
 s062a_door_pieceB.rcm
 saru_board.mdl
+saru_board.tri
 saru_board_e.mdl
 saru_board_e.tri
 saru_board_k.mdl
@@ -102,6 +103,7 @@ sna_hair_weight_vr_dmo.eft
 sna_hair_weight_vr_dmo.mdl
 sna_hair_weight_vr_dmo.tri
 sru_fire.mdl
+sru_fire.tri
 sru_item_branch_l.mdl
 sru_item_branch_l.tri
 sru_item_branch_r.mdl
@@ -118,8 +120,11 @@ sru_item_lamp.tri
 sru_item_loupe.mdl
 sru_item_loupe.tri
 sru_leaf.mdl
+sru_leaf.tri
 sru_snow.mdl
+sru_snow.tri
 sru_water.mdl
+sru_water.tri
 stname_saru04_alp_ovl.img
 stname_saru04_f_alp_ovl.img
 stname_saru04_g_alp_ovl.img

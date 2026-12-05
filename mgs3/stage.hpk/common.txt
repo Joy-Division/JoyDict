@@ -432,8 +432,11 @@ demotheater1.mdn
 demotheater1.txn
 demotheater_back.mdn
 demotheater_back.txn
+demotheater_category.txn
 demotheater_florgrid.mdn
 demotheater_florgrid.txn
+demotheater_image0.txn
+demotheater_image1.txn
 demotheater_realshadow.mdn
 demotheater_realshadow.txn
 directed_by_hideo_kojima.raw
@@ -634,6 +637,7 @@ eva_nml.mtar
 eva_nml.mtsq
 eva_sidecar.mtar
 eva_sidecar.mtsq
+eve.txn
 eve_171.mtar
 eve_171.mtsq
 eve_bounding_bike.mdn
@@ -2905,6 +2909,7 @@ sdl_def.mtar
 sdl_def.mtsq
 sdl_def.txn
 sec_def_dmo.mdn
+secrettheater_image.txn
 shag.eft
 shag.mdn
 shag.txn
